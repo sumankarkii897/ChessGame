@@ -8,7 +8,7 @@ This project demonstrates core concepts of **React state management**, **game lo
 ## 🚀 Live Demo
 
 👉 Deployed on Vercel:  
-**https://your-project-name.vercel.app**
+**https://chess-game-hnkw5lpts-sumankarkii897s-projects.vercel.app/**
 
 ---
 
